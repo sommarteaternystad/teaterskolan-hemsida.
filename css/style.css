@@ -1918,7 +1918,7 @@ h3 {
 
 .week-schedule {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: 2fr 3fr 2fr 2fr 1fr;
   gap: 14px;
   align-items: start;
 }
@@ -1948,7 +1948,7 @@ h3 {
 .ks-tracks {
   display: grid;
   gap: 6px;
-  grid-auto-rows: minmax(30px, auto);
+  grid-auto-rows: 40px;
 }
 
 .ks-tracks--1 { grid-template-columns: 1fr; }
