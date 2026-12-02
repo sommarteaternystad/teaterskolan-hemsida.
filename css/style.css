@@ -1948,12 +1948,23 @@ h3 {
 .ks-tracks {
   display: flex;
   gap: 6px;
-  height: 630px;
+  height: 444px;
 }
 
 .ks-col {
   flex: 1;
   position: relative;
+}
+
+.ks-col::after {
+  content: '';
+  position: absolute;
+  top: 192px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255,255,255,0.12);
+  pointer-events: none;
 }
 
 .ks-card {
